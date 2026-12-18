@@ -1,42 +1,17 @@
-<div align="center">
+# Hi, I'm Eskimek
 
-<img src="assets/header.svg" width="100%" alt="Eskimek" />
+Developer and creator building automation, AI tools and everything in between. 31337.
 
-<br/><br/>
+## About Me
 
-<sub><b>TECHNOLOGIES</b></sub>
+[![Email](https://img.shields.io/badge/Email-eskimek001%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:eskimek001@gmail.com)
+![Discord](https://img.shields.io/badge/Discord-eskimek-5865F2?style=flat-square&logo=discord&logoColor=white)
+![31337](https://img.shields.io/badge/31337-1f6feb?style=flat-square)
 
-<br/><br/>
+## Tools
 
-<img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="TypeScript" />
-<img src="https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=csharp&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="C#" />
-<img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="C++" />
-<img src="https://img.shields.io/badge/PowerShell-0d1117?style=flat-square&logo=powershell&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="PowerShell" />
+<img src="https://skillicons.dev/icons?i=github,vscode,git,docker,powershell,figma&theme=dark" alt="Tools" />
 
-<img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="Node.js" />
-<img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="React" />
-<img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="Git" />
-<img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=8da2c8&labelColor=0d1117&color=21262d" alt="PostgreSQL" />
+## Technology Stack
 
-<br/>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<br/>
-
-<sub><b>CONTACT</b></sub>
-
-<br/><br/>
-
-<a href="mailto:eskimek001@gmail.com">eskimek001@gmail.com</a>
-&nbsp;&nbsp;/&nbsp;&nbsp;
-Discord: <b>eskimek</b>
-
-<br/>
-
-<img src="assets/footer.svg" width="100%" alt="31337" />
-
-</div>
+<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,cs,cpp,nodejs,react,vite,flask,fastapi,sqlite,postgres&theme=dark" alt="Technology stack" />
