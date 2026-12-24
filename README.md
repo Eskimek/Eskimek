@@ -1,6 +1,6 @@
 # Hi, I'm Eskimek
 
-Developer and creator building automation, AI tools and everything in between. 31337.
+Developer and creator building automation, AI tools and everything in between
 
 ## About Me
 
